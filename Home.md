@@ -1,2 +1,2 @@
-Learn datapack and config about WaterSource.
+Learn about datapack and configs of WaterSource.
 🥤 ☕ 🍵 🌧️ 🥥 🍼 
